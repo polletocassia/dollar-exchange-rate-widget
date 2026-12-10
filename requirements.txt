@@ -1,9 +1,7 @@
-Ambiente virtual
-python -m venv .venv
-
-Ativar ambiente virtual
-Windows: .\.venv\Scripts\Activate.ps1
-Linux: source .venv/bin/activate
-
-Bibliotecas de instalação
-pip install jupyterlab requests pandas matplotlib ipywidgets python-dotenv tzdata
+jupyterlab 
+requests
+pandas 
+matplotlib 
+ipywidgets 
+python-dotenv 
+tzdata
